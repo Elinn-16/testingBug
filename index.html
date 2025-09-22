@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Debugging en Chrome</title>
+</head>
+<body>
+    <h2>Ejemplo de Debugging</h2>
+    <p id="resultado"></p>
+
+    <script>
+        function dividir(a, b) {
+            return a / b;
+        }
+
+        let x = 10;
+        let y = "2"; // error: es un string, no un número
+
+        let resultado = dividir(x, y);
+
+        document.getElementById("resultado").innerHTML = "El resultado es: " + resultado;
+    </script>
+</body>
+</html>
